@@ -26,6 +26,3 @@ Want to contribute? Check out our repos, submit issues or pull requests, and joi
 * link:https://github.com/BigZaphod/COW[The original project]
 * link:https://esolangs.org/wiki/COW[Esolang Wiki - COW]
 
-== Fun Fact
-
-Cow is a language where your code literally speaks in moos. Turn those cow sounds into programs! 🐄🚀
